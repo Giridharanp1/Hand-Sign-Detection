@@ -14,7 +14,7 @@ from collections import deque, Counter
 
 # === CONFIG ===
 MODEL_PATH = "sign_language_model.h5"
-DATA_DIR = r"C:\Users\adith\OneDrive\Desktop\SignLanguageDetection\Data"
+DATA_DIR = r"C:\Users\Giridharan\Downloads\SignLanguageDetection\Data"
 IMG_SIZE = 224
 OFFSET = 20
 WHITE_BG_SIZE = 300
